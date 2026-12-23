@@ -1,0 +1,6 @@
+{
+  "name": "AmanahPoin",
+  "description": "Sistem Reward & Punishment Siswa dan Santri untuk Sekolah & Pesantren Terpadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

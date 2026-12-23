@@ -1,0 +1,610 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monitoring &amp; Peringkat Poin — AmanahPoin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4201d08bc3fb7cd7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#186A60',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F4ED',
+        'on-success-container': '#0B463E',
+        'warning': '#A14B08',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF0D7',
+        'on-warning-container': '#6B2E04',
+        'light-primary': '#973319',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A2E',
+        'light-on-primary-container': '#FFECE8',
+        'light-secondary': '#186A60',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#A4EEE1',
+        'light-on-secondary-container': '#1F6E64',
+        'light-tertiary': '#005E6E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00788D',
+        'light-on-tertiary-container': '#D8F6FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FBDCD4',
+        'light-on-surface-variant': '#57423D',
+        'light-outline': '#8B716B',
+        'light-outline-variant': '#DEC0B9',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB4A2',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB4A2',
+        'dark-on-primary': '#611200',
+        'dark-primary-container': '#B84A2E',
+        'dark-on-primary-container': '#FFECE8',
+        'dark-secondary': '#8BD4C8',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#005D54',
+        'dark-on-secondary-container': '#8AD4C7',
+        'dark-tertiary': '#7CD3EA',
+        'dark-on-tertiary': '#003640',
+        'dark-tertiary-container': '#00788D',
+        'dark-on-tertiary-container': '#D8F6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#57423D',
+        'dark-on-surface-variant': '#DEC0B9',
+        'dark-outline': '#A68B84',
+        'dark-outline-variant': '#57423D',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#A43C21',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Header Navigation (Shell Parity with DashboardUtama) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant/60">
+      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Brand & Mobile Menu Toggle -->
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm min-w-0">
+          <button type="button" onclick="toggleMobileNav()" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[22px]">menu</span>
+          </button>
+          <a href="#dashboard" class="flex items-center gap-2 min-w-0">
+            <span class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-md bg-light-primary text-light-on-primary shrink-0">
+              <span class="material-symbols-outlined text-[18px] sm:text-[20px]" aria-hidden="true">verified_user</span>
+            </span>
+            <span class="font-headline text-headline-md text-light-on-surface truncate" data-design-text-token="headline-md">AmanahPoin</span>
+          </a>
+        </div>
+
+        <!-- Desktop Primary Navigation -->
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-1">
+          <a href="#dashboard" class="shrink-0 px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Dashboard</a>
+          <a href="#siswa" class="nav-restricted shrink-0 px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Siswa &amp; Santri</a>
+          <a href="#transaksi" class="nav-restricted shrink-0 px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Transaksi</a>
+          <a href="#monitoring" class="nav-restricted shrink-0 px-3 py-2 rounded-full bg-light-surface-variant text-light-on-surface font-label text-label-lg" data-design-text-token="label-lg">Monitoring Poin</a>
+          <a href="#pembinaan" class="nav-restricted shrink-0 px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Pembinaan</a>
+          <a href="#laporan" class="shrink-0 px-3 py-2 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Laporan</a>
+        </nav>
+
+        <!-- Role Switcher & Primary Action -->
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+          <div class="flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant/60">
+            <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant hidden sm:inline" aria-hidden="true">badge</span>
+            <label for="roleSelect" class="sr-only">Pilih Peran Pengguna</label>
+            <select id="roleSelect" onchange="applyRolePermissions(this.value)" class="bg-transparent border-0 p-0 pr-5 max-w-[110px] sm:max-w-none font-label text-label-sm text-light-on-surface focus:ring-0 cursor-pointer truncate">
+              <option value="admin">Admin</option>
+              <option value="guru">Guru</option>
+              <option value="musyrif">Musyrif</option>
+              <option value="kesiswaan" selected>Kesiswaan</option>
+              <option value="pimpinan">Pimpinan</option>
+            </select>
+          </div>
+
+          <button id="btnCatatTransaksi" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="showToast(&#39;Gunakan tombol Catat Transaksi pada Dashboard atau menu Transaksi.&#39;)" class="shrink-0 inline-flex items-center justify-center gap-gutter-xs sm:gap-gutter-sm px-3 sm:px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+            <span class="hidden sm:inline" data-design-text-token="label-lg">Catat Transaksi</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobileNav" hidden class="lg:hidden border-t border-light-outline-variant/60 bg-light-surface-container-lowest px-gutter-md py-gutter-sm flex flex-col gap-1">
+        <a href="#dashboard" class="px-3 py-2 rounded-md text-light-on-surface-variant font-label text-label-lg">Dashboard</a>
+        <a href="#siswa" class="nav-restricted px-3 py-2 rounded-md text-light-on-surface-variant font-label text-label-lg">Siswa &amp; Santri</a>
+        <a href="#transaksi" class="nav-restricted px-3 py-2 rounded-md text-light-on-surface-variant font-label text-label-lg">Transaksi</a>
+        <a href="#monitoring" class="nav-restricted px-3 py-2 rounded-md bg-light-surface-variant text-light-on-surface font-label text-label-lg">Monitoring Poin</a>
+        <a href="#pembinaan" class="nav-restricted px-3 py-2 rounded-md text-light-on-surface-variant font-label text-label-lg">Pembinaan</a>
+        <a href="#laporan" class="px-3 py-2 rounded-md text-light-on-surface-variant font-label text-label-lg">Laporan</a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 w-full max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-lg py-gutter-lg pb-24 flex flex-col gap-gutter-lg">
+      <!-- Page Header -->
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Monitoring &amp; Peringkat Poin</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-0.5 text-pretty" data-design-text-token="body-md">
+            Pantau akumulasi poin bersih, tren perkembangan, peringkat siswa/santri, dan catatan pelanggaran berulang.
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="resetFilters()" class="px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Reset Filter</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Multi-Criteria Filter Bar -->
+      <section aria-label="Filter Monitoring Poin" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/60 p-gutter-md shadow-sm grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-sm">
+        <div class="flex flex-col gap-1">
+          <label for="searchInput" class="font-label text-label-sm text-light-on-surface-variant">Cari Nama / NIS</label>
+          <div class="relative">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="searchInput" type="text" oninput="applyTableFilters()" placeholder="Nama atau NIS..." class="w-full pl-9 pr-3 py-2 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-sm focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <label for="filterJenjang" class="font-label text-label-sm text-light-on-surface-variant">Jenjang</label>
+          <select id="filterJenjang" onchange="applyTableFilters()" class="rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-sm">
+            <option value="all">Semua Jenjang</option>
+            <option value="SMA">SMA</option>
+            <option value="SMP">SMP</option>
+            <option value="Pesantren">Pesantren</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <label for="filterKelas" class="font-label text-label-sm text-light-on-surface-variant">Kelas</label>
+          <select id="filterKelas" onchange="applyTableFilters()" class="rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-sm">
+            <option value="all">Semua Kelas</option>
+            <option value="X IPS 1">X IPS 1</option>
+            <option value="X IPS 2">X IPS 2</option>
+            <option value="XI IPA 1">XI IPA 1</option>
+            <option value="XI IPA 2">XI IPA 2</option>
+            <option value="XII IPA 1">XII IPA 1</option>
+            <option value="XII Bahasa">XII Bahasa</option>
+            <option value="VIII B SMP">VIII B SMP</option>
+            <option value="IX A SMP">IX A SMP</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <label for="filterAsrama" class="font-label text-label-sm text-light-on-surface-variant">Asrama</label>
+          <select id="filterAsrama" onchange="applyTableFilters()" class="rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-sm">
+            <option value="all">Semua Asrama</option>
+            <option value="Al-Farabi">Al-Farabi</option>
+            <option value="Ibnu Sina">Ibnu Sina</option>
+            <option value="Khadijah">Khadijah</option>
+            <option value="Non-Asrama">Non-Asrama</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <label for="filterPeriode" class="font-label text-label-sm text-light-on-surface-variant">Periode</label>
+          <select id="filterPeriode" onchange="updatePeriodLabel(this.value)" class="rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-sm">
+            <option value="Semester Ganjil 2026">Semester Ganjil 2026</option>
+            <option value="Desember 2026">Desember 2026</option>
+            <option value="November 2026">November 2026</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Analytics Trend & Repeated Violations Split -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-stretch">
+        <!-- Point Progression Chart (7 cols) -->
+        <article data-component-id="card-progression" data-component-type="card" data-component-variant="elevated" class="lg:col-span-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+          <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Grafik Perkembangan Poin</h2>
+              <p id="periodSubtitle" class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">Rata-rata akumulasi poin bersih • Semester Ganjil 2026</p>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-light-secondary"></span>Pesantren
+              </span>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>Sekolah Umum
+              </span>
+            </div>
+          </header>
+
+          <div class="w-full overflow-x-auto">
+            <svg viewBox="0 0 600 210" class="w-full min-w-[440px] h-52" role="img" aria-label="Grafik garis perkembangan rata-rata poin siswa dan santri">
+              <!-- Gridlines -->
+              <line x1="40" y1="25" x2="580" y2="25" stroke="#DEC0B9" stroke-opacity="0.4" stroke-dasharray="3 3"></line>
+              <line x1="40" y1="65" x2="580" y2="65" stroke="#DEC0B9" stroke-opacity="0.4" stroke-dasharray="3 3"></line>
+              <line x1="40" y1="105" x2="580" y2="105" stroke="#DEC0B9" stroke-opacity="0.4" stroke-dasharray="3 3"></line>
+              <line x1="40" y1="145" x2="580" y2="145" stroke="#DEC0B9" stroke-opacity="0.4" stroke-dasharray="3 3"></line>
+              <line x1="40" y1="180" x2="580" y2="180" stroke="#8B716B" stroke-opacity="0.5"></line>
+
+              <!-- Y-axis -->
+              <text x="32" y="29" text-anchor="end" fill="#57423D" font-size="11" font-family="Fira Code, monospace">200</text>
+              <text x="32" y="69" text-anchor="end" fill="#57423D" font-size="11" font-family="Fira Code, monospace">150</text>
+              <text x="32" y="109" text-anchor="end" fill="#57423D" font-size="11" font-family="Fira Code, monospace">100</text>
+              <text x="32" y="149" text-anchor="end" fill="#57423D" font-size="11" font-family="Fira Code, monospace">50</text>
+              <text x="32" y="184" text-anchor="end" fill="#57423D" font-size="11" font-family="Fira Code, monospace">0</text>
+
+              <!-- Pesantren Line (#186A60) -->
+              <polyline fill="none" stroke="#186A60" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="70,132 165,114 260,96 355,80 450,62 545,42"></polyline>
+              <circle cx="70" cy="132" r="4" fill="#186A60"></circle>
+              <circle cx="165" cy="114" r="4" fill="#186A60"></circle>
+              <circle cx="260" cy="96" r="4" fill="#186A60"></circle>
+              <circle cx="355" cy="80" r="4" fill="#186A60"></circle>
+              <circle cx="450" cy="62" r="4" fill="#186A60"></circle>
+              <circle cx="545" cy="42" r="5" fill="#186A60"></circle>
+
+              <!-- Sekolah Umum Line (#973319) -->
+              <polyline fill="none" stroke="#973319" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="70,146 165,135 260,120 355,108 450,90 545,74"></polyline>
+              <circle cx="70" cy="146" r="4" fill="#973319"></circle>
+              <circle cx="165" cy="135" r="4" fill="#973319"></circle>
+              <circle cx="260" cy="120" r="4" fill="#973319"></circle>
+              <circle cx="355" cy="108" r="4" fill="#973319"></circle>
+              <circle cx="450" cy="90" r="4" fill="#973319"></circle>
+              <circle cx="545" cy="74" r="5" fill="#973319"></circle>
+
+              <!-- X-axis labels -->
+              <text x="70" y="200" text-anchor="middle" fill="#57423D" font-size="12" font-family="DM Sans, sans-serif">Jul</text>
+              <text x="165" y="200" text-anchor="middle" fill="#57423D" font-size="12" font-family="DM Sans, sans-serif">Agu</text>
+              <text x="260" y="200" text-anchor="middle" fill="#57423D" font-size="12" font-family="DM Sans, sans-serif">Sep</text>
+              <text x="355" y="200" text-anchor="middle" fill="#57423D" font-size="12" font-family="DM Sans, sans-serif">Okt</text>
+              <text x="450" y="200" text-anchor="middle" fill="#57423D" font-size="12" font-family="DM Sans, sans-serif">Nov</text>
+              <text x="545" y="200" text-anchor="middle" fill="#1B1C1A" font-weight="600" font-size="12" font-family="DM Sans, sans-serif">Des</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Repeated Violations Attention Card (5 cols) -->
+        <article data-component-id="card-repeated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/60 p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Catatan Pelanggaran Berulang</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Siswa/santri prioritas pendampingan pembinaan edukatif</p>
+            </div>
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-warning-container text-on-warning-container shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">support_agent</span>
+            </span>
+          </header>
+
+          <ul class="flex flex-col divide-y divide-light-outline-variant/40">
+            <li class="py-3 flex items-center justify-between gap-gutter-sm">
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Muhammad Rizky Pratama</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">XI IPA 2 • Al-Farabi • 4 catatan berulang</p>
+              </div>
+              <div class="flex items-center gap-gutter-sm shrink-0">
+                <span class="font-mono text-mono-md text-light-error tabular-nums" data-design-text-token="mono-md">-35</span>
+                <button type="button" onclick="openHistoryModal(&#39;Muhammad Rizky Pratama&#39;, &#39;20260142&#39;, &#39;XI IPA 2 • Al-Farabi&#39;)" class="px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm hover:opacity-90">Tinjau</button>
+              </div>
+            </li>
+            <li class="py-3 flex items-center justify-between gap-gutter-sm">
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Fajar Maulana</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">VIII B SMP • Non-Asrama • 3 catatan berulang</p>
+              </div>
+              <div class="flex items-center gap-gutter-sm shrink-0">
+                <span class="font-mono text-mono-md text-light-error tabular-nums" data-design-text-token="mono-md">-25</span>
+                <button type="button" onclick="openHistoryModal(&#39;Fajar Maulana&#39;, &#39;20260315&#39;, &#39;VIII B SMP • Non-Asrama&#39;)" class="px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm hover:opacity-90">Tinjau</button>
+              </div>
+            </li>
+            <li class="py-3 flex items-center justify-between gap-gutter-sm">
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ilham Ramadhan</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">X IPS 1 • Ibnu Sina • 3 catatan berulang</p>
+              </div>
+              <div class="flex items-center gap-gutter-sm shrink-0">
+                <span class="font-mono text-mono-md text-light-error tabular-nums" data-design-text-token="mono-md">-15</span>
+                <button type="button" onclick="openHistoryModal(&#39;Ilham Ramadhan&#39;, &#39;20260411&#39;, &#39;X IPS 1 • Ibnu Sina&#39;)" class="px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm hover:opacity-90">Tinjau</button>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Leaderboard & Total Poin Table -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Peringkat &amp; Akumulasi Poin Siswa/Santri</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dihitung otomatis dari seluruh transaksi reward dan punishment yang tercatat.</p>
+          </div>
+          <span id="tableCountLabel" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Menampilkan 6 siswa/santri</span>
+        </div>
+
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant/60">
+              <tr>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Peringkat</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">NIS</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Nama Siswa / Santri</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Jenjang &amp; Kelas</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Asrama</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider text-right">Reward</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider text-right">Punishment</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider text-right">Total Poin</th>
+                <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider text-right">Riwayat</th>
+              </tr>
+            </thead>
+            <tbody id="monitoringTableBody" class="divide-y divide-light-outline-variant/40">
+              <tr data-jenjang="SMA" data-kelas="XI IPA 1" data-asrama="Al-Farabi" data-search="20260012 Ahmad Fauzan" class="student-row hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+                <td class="px-gutter-md py-3"><span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-success-container text-on-success-container font-mono text-mono-md tabular-nums">1</span></td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums">20260012</td>
+                <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface">Ahmad Fauzan</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">SMA • XI IPA 1</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Al-Farabi</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-secondary text-right tabular-nums">+220</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-error text-right tabular-nums">-10</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-secondary text-right tabular-nums">+210</td>
+                <td class="px-gutter-md py-3 text-right"><button type="button" onclick="openHistoryModal(&#39;Ahmad Fauzan&#39;, &#39;20260012&#39;, &#39;XI IPA 1 • Al-Farabi&#39;)" class="px-3 py-1 rounded-full border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary">Lihat Riwayat</button></td>
+              </tr>
+              <tr data-jenjang="SMA" data-kelas="X IPS 2" data-asrama="Khadijah" data-search="20260045 Nadia Khairunnisa" class="student-row hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+                <td class="px-gutter-md py-3"><span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-container text-light-on-surface font-mono text-mono-md tabular-nums">2</span></td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums">20260045</td>
+                <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface">Nadia Khairunnisa</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">SMA • X IPS 2</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Khadijah</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-secondary text-right tabular-nums">+195</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant text-right tabular-nums">0</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-secondary text-right tabular-nums">+195</td>
+                <td class="px-gutter-md py-3 text-right"><button type="button" onclick="openHistoryModal(&#39;Nadia Khairunnisa&#39;, &#39;20260045&#39;, &#39;X IPS 2 • Khadijah&#39;)" class="px-3 py-1 rounded-full border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary">Lihat Riwayat</button></td>
+              </tr>
+              <tr data-jenjang="SMP" data-kelas="IX A SMP" data-asrama="Ibnu Sina" data-search="20260118 Zaidan Al-Hafidz" class="student-row hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+                <td class="px-gutter-md py-3"><span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-container text-light-on-surface font-mono text-mono-md tabular-nums">3</span></td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums">20260118</td>
+                <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface">Zaidan Al-Hafidz</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">SMP • IX A SMP</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Ibnu Sina</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-secondary text-right tabular-nums">+190</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-error text-right tabular-nums">-5</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-secondary text-right tabular-nums">+185</td>
+                <td class="px-gutter-md py-3 text-right"><button type="button" onclick="openHistoryModal(&#39;Zaidan Al-Hafidz&#39;, &#39;20260118&#39;, &#39;IX A SMP • Ibnu Sina&#39;)" class="px-3 py-1 rounded-full border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary">Lihat Riwayat</button></td>
+              </tr>
+              <tr data-jenjang="Pesantren" data-kelas="XII IPA 1" data-asrama="Ibnu Sina" data-search="20260204 Ahmad Zaki Ramadhan" class="student-row hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+                <td class="px-gutter-md py-3"><span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-surface-container text-light-on-surface font-mono text-mono-md tabular-nums">4</span></td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums">20260204</td>
+                <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface">Ahmad Zaki Ramadhan</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Pesantren • XII IPA 1</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Ibnu Sina</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-secondary text-right tabular-nums">+165</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-error text-right tabular-nums">-15</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-secondary text-right tabular-nums">+150</td>
+                <td class="px-gutter-md py-3 text-right"><button type="button" onclick="openHistoryModal(&#39;Ahmad Zaki Ramadhan&#39;, &#39;20260204&#39;, &#39;XII IPA 1 • Ibnu Sina&#39;)" class="px-3 py-1 rounded-full border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary">Lihat Riwayat</button></td>
+              </tr>
+              <tr data-jenjang="SMP" data-kelas="VIII B SMP" data-asrama="Non-Asrama" data-search="20260315 Fajar Maulana" class="student-row hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+                <td class="px-gutter-md py-3"><span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-warning-container text-on-warning-container font-mono text-mono-md tabular-nums">5</span></td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums">20260315</td>
+                <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface">Fajar Maulana</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">SMP • VIII B SMP</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Non-Asrama</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-secondary text-right tabular-nums">+20</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-error text-right tabular-nums">-45</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-error text-right tabular-nums">-25</td>
+                <td class="px-gutter-md py-3 text-right"><button type="button" onclick="openHistoryModal(&#39;Fajar Maulana&#39;, &#39;20260315&#39;, &#39;VIII B SMP • Non-Asrama&#39;)" class="px-3 py-1 rounded-full border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary">Lihat Riwayat</button></td>
+              </tr>
+              <tr data-jenjang="Pesantren" data-kelas="XI IPA 2" data-asrama="Al-Farabi" data-search="20260142 Muhammad Rizky Pratama" class="student-row hover:bg-light-surface-container-low/60 transition-colors duration-state-change">
+                <td class="px-gutter-md py-3"><span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-light-error-container text-light-on-error-container font-mono text-mono-md tabular-nums">6</span></td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums">20260142</td>
+                <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface">Muhammad Rizky Pratama</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Pesantren • XI IPA 2</td>
+                <td class="px-gutter-md py-3 font-body text-body-sm text-light-on-surface-variant">Al-Farabi</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-secondary text-right tabular-nums">+15</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-error text-right tabular-nums">-50</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-error text-right tabular-nums">-35</td>
+                <td class="px-gutter-md py-3 text-right"><button type="button" onclick="openHistoryModal(&#39;Muhammad Rizky Pratama&#39;, &#39;20260142&#39;, &#39;XI IPA 2 • Al-Farabi&#39;)" class="px-3 py-1 rounded-full border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary">Lihat Riwayat</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal: Riwayat Reward & Punishment Siswa/Santri -->
+  <dialog id="historyModal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="histTitle" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-0 shadow-xl max-w-xl w-full backdrop:bg-light-scrim/40">
+    <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-light-outline-variant/50">
+      <div>
+        <h2 id="histTitle" class="font-headline text-headline-md text-light-on-surface">Riwayat Poin Siswa/Santri</h2>
+        <p id="histSubtitle" class="font-body text-body-sm text-light-on-surface-variant mt-0.5">NIS • Kelas • Asrama</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;historyModal&#39;).close()" aria-label="Tutup dialog" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+    <div class="p-gutter-lg flex flex-col gap-gutter-sm max-h-[420px] overflow-y-auto">
+      <div class="flex items-center justify-between p-gutter-md rounded-md bg-light-surface-container-low">
+        <div>
+          <p class="font-title text-title-md text-light-on-surface">Setoran Hafalan Juz 30</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant">20 Des 2026 • Dicatat oleh Ust. Hasan • Tervalidasi</p>
+        </div>
+        <span class="font-mono text-mono-md text-light-secondary tabular-nums">+25</span>
+      </div>
+      <div class="flex items-center justify-between p-gutter-md rounded-md bg-light-surface-container-low">
+        <div>
+          <p class="font-title text-title-md text-light-on-surface">Terlambat Shalat Berjamaah</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant">23 Des 2026 • Dicatat oleh Ust. Hasan • Menunggu Validasi</p>
+        </div>
+        <span class="font-mono text-mono-md text-light-error tabular-nums">-10</span>
+      </div>
+    </div>
+    <footer class="flex items-center justify-end gap-gutter-sm px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant/50">
+      <button type="button" onclick="document.getElementById(&#39;historyModal&#39;).close()" class="px-5 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Tutup</button>
+    </footer>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div id="toastNotice" hidden role="status" class="fixed bottom-6 right-6 z-50 rounded-full bg-light-inverse-surface text-light-inverse-on-surface px-5 py-3 shadow-lg flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">info</span>
+    <span id="toastText" class="font-label text-label-lg">Filter diterapkan.</span>
+  </div>
+
+  <script>
+    function toggleMobileNav() {
+      const nav = document.getElementById('mobileNav');
+      nav.hidden = !nav.hidden;
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastNotice');
+      document.getElementById('toastText').textContent = msg;
+      toast.hidden = false;
+      setTimeout(() => { toast.hidden = true; }, 3000);
+    }
+
+    function applyRolePermissions(role) {
+      const btnCatat = document.getElementById('btnCatatTransaksi');
+      const restrictedNav = document.querySelectorAll('.nav-restricted');
+      if (role === 'pimpinan') {
+        btnCatat.hidden = true;
+        restrictedNav.forEach(el => el.hidden = true);
+      } else {
+        btnCatat.hidden = false;
+        restrictedNav.forEach(el => el.hidden = false);
+      }
+      showToast('Tampilan disesuaikan untuk peran ' + role.toUpperCase());
+    }
+
+    function updatePeriodLabel(val) {
+      document.getElementById('periodSubtitle').textContent = 'Rata-rata akumulasi poin bersih • ' + val;
+      showToast('Periode diubah ke ' + val);
+    }
+
+    function applyTableFilters() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const j = document.getElementById('filterJenjang').value;
+      const k = document.getElementById('filterKelas').value;
+      const a = document.getElementById('filterAsrama').value;
+      const rows = document.querySelectorAll('.student-row');
+      let visible = 0;
+
+      rows.forEach(row => {
+        const matchSearch = !q || row.dataset.search.toLowerCase().includes(q);
+        const matchJ = j === 'all' || row.dataset.jenjang === j;
+        const matchK = k === 'all' || row.dataset.kelas === k;
+        const matchA = a === 'all' || row.dataset.asrama === a;
+        const show = matchSearch && matchJ && matchK && matchA;
+        row.hidden = !show;
+        if (show) visible++;
+      });
+
+      document.getElementById('tableCountLabel').textContent = 'Menampilkan ' + visible + ' siswa/santri';
+    }
+
+    function resetFilters() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('filterJenjang').value = 'all';
+      document.getElementById('filterKelas').value = 'all';
+      document.getElementById('filterAsrama').value = 'all';
+      applyTableFilters();
+      showToast('Semua filter dikembalikan ke awal.');
+    }
+
+    function openHistoryModal(nama, nis, info) {
+      document.getElementById('histTitle').textContent = 'Riwayat Poin — ' + nama;
+      document.getElementById('histSubtitle').textContent = 'NIS ' + nis + ' • ' + info;
+      document.getElementById('historyModal').showModal();
+    }
+  </script>
+
+
+</body></html>
